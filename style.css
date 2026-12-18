@@ -2898,3 +2898,23 @@ a[href*="whatsapp"] svg {
     visibility: visible !important;
     opacity: 1 !important;
 }
+
+/* =========================================================
+   9. MISSING LOGO STYLES (LOCUS, IEEE)
+========================================================= */
+
+.org-logo.locus{
+  background:#1f3b73;
+  color:#fff;
+}
+
+.org-logo.ieee{
+  background:#00629b;
+  color:#fff;
+  font-size:8px;
+}
+
+/* Links inside chatbot messages */
+.message a{
+  text-decoration:underline;
+}
